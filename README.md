@@ -1,3 +1,5 @@
+<!-- Status: current. Last verified: 2026-12-25 (classification against repo at 0714d85). Owner: this file describes the published data; the Speedready app repo owns the generators, the language list and data licences, see AGENTS.md. -->
+
 # Speedready dictionaries
 
 Word-by-word dictionaries for the [Speedready](https://github.com/cYoren/speedready) web, Android and iOS reader:
